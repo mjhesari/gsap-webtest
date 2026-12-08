@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #0a0a0c;
+  --color-foreground: #e8e8e6;
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display);
+  --font-mono: var(--font-mono);
+}
+
+html {
+  background: #0a0a0c;
+  scroll-behavior: auto;
+}
+
+body {
+  background: #0a0a0c;
+  color: #e8e8e6;
+}
+
+.font-display {
+  font-family: var(--font-display), sans-serif;
+  font-weight: 500;
+}
+
+/* Respect reduced-motion preference: disable chapter reveal transitions */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
